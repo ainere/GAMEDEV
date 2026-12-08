@@ -44,6 +44,7 @@ Outputs       = Refer to branches for specific outputs
 | **Gameplay: Knockdown** | `knockdown` | Unity carnival game with hinged duck targets, three conveyor rows, Static and Moving modes, and FPS mouse aiming | [View Output →](https://github.com/ainere/GAMEDEV/tree/knockdown) |
 | **Prototyping 2: Ray-OE zoning** | `ray-oe-zoning` | Unity stealth game with raycast and detection mechanics | [View Output →](https://github.com/ainere/GAMEDEV/tree/ray-oe-zoning) |
 | **Particles: Super Sentai Transform!** | `particles-super-sentai-transform` | Unity particle VFX showcases: a Super Sentai team transformation, elemental bending and a final boss aura, with a demo video | [View Output →](https://github.com/ainere/GAMEDEV/tree/particles-super-sentai-transform) |
+| **MO - Game Demo/Render Showcase** | `mo-game-demo-render-showcase` | Unity URP lighting showcase of a lighthouse and coastal pier at night: baked global illumination, light and reflection probes, custom shaders, particle systems and post-processing, with a demo video | [View Output →](https://github.com/ainere/GAMEDEV/tree/mo-game-demo-render-showcase) |
 ---
 
 <div align="center">
